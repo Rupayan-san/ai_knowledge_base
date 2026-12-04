@@ -1,7 +1,7 @@
 import pool from "../src/config/database.config.ts";
 import { generateEmbeddings } from "../src/services/embedding.service.ts";
 import { storeChunks } from "../src/services/documentStorage.service.ts";
-import { semanticSearch } from "../src/services/semanticSearch.service.ts";
+import semanticSearch from "../src/services/semanticSearch.service.ts";
 import { ApiError } from "../utils/ApiError.utils.ts";
 
 let passed = 0;
